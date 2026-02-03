@@ -11,6 +11,8 @@ This checklist represents knowledge captured through active cybersecurity study 
 **Notes:**
 Not every technique is covered in these notes, however a good majority is.
 
+AI (*Claude) was used to reformat these notes to make them ready to actually share. I spent a lot of time ensuring it didn't miss context from my original notes however it still might have.
+
 ---
 
 ## TABLE OF CONTENTS

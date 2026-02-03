@@ -33,12 +33,5 @@ AI (*Claude) was used to reformat these notes to make them ready to actually sha
 
 ---
 
-## Additional Resources
-
-- [[Fix-Context]]
-- [[Missing-Potentially]]
-
----
-
 **Created:** Over 2+ years of continuous learning  
 **Last Updated:** February 3, 2026

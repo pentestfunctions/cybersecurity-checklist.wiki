@@ -12,7 +12,7 @@ This is a living reference guide that reflects genuine learning from the ground 
 
 ### Quick Links
 
-- [[Home]] | [[13-Quick-Reference-Checklists]] | [[Fix-Context]]
+- [[Home]] |
 
 ---
 

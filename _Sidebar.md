@@ -35,11 +35,4 @@
 
 ---
 
-## Additional Resources
-
-- [[Fix-Context]]
-- [[Missing-Potentially]]
-
----
-
 **Last Updated:** February 3, 2026

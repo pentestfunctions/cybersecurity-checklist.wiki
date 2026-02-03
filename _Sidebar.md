@@ -5,7 +5,7 @@
 **[[Home]]**
 
 ### Core Foundations
-- [[01-Foundational-Security-Concepts|Foundational Security Concepts]]
+- [[01-Foundational-Security-Concepts|01-Foundational-Security-Concepts]]
 - [[02-Operating-Systems|Operating Systems]]
 - [[03-Networking-and-Infrastructure|Networking & Infrastructure]]
 

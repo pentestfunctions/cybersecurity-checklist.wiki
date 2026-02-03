@@ -17,19 +17,19 @@ AI (*Claude) was used to reformat these notes to make them ready to actually sha
 
 ## TABLE OF CONTENTS
 
-1. [[01-Foundational-Security-Concepts]]
-2. [[02-Operating-Systems]]
-3. [[03-Networking-and-Infrastructure]]
-4. [[04-Web-Application-Security]]
-5. [[05-Cryptography-and-Authentication]]
-6. [[06-Penetration-Testing-and-Red-Teaming]]
-7. [[07-Social-Engineering-and-Physical-Security]]
-8. [[08-Forensics-and-Incident-Response]]
-9. [[09-Cloud-and-Modern-Infrastructure]]
-10. [[10-Tools-Commands-and-Automation]]
-11. [[11-Compliance-Governance-and-Business]]
-12. [[12-Emerging-Technologies]]
-13. [[13-Quick-Reference-Checklists]]
+- [[01-Foundational-Security-Concepts|01-Foundational-Security-Concepts]]
+- [[02-Operating-Systems|Operating Systems]]
+- [[03-Networking-and-Infrastructure|Networking & Infrastructure]]
+- [[04-Web-Application-Security|Web Application Security]]
+- [[05-Cryptography-and-Authentication|Cryptography & Authentication]]
+- [[06-Penetration-Testing-and-Red-Teaming|Penetration Testing & Red Teaming]]
+- [[07-Social-Engineering-and-Physical-Security|Social Engineering & Physical 
+- [[08-Forensics-and-Incident-Response|Forensics & Incident Response]]
+- [[09-Cloud-and-Modern-Infrastructure|Cloud & Modern Infrastructure]]
+- [[10-Tools-Commands-and-Automation|Tools, Commands & Automation]]
+- [[11-Compliance-Governance-and-Business|Compliance, Governance & Business]]
+- [[12-Emerging-Technologies|Emerging Technologies]]
+- [[13-Quick-Reference-Checklists|Quick Reference & Checklists]]
 
 ---
 

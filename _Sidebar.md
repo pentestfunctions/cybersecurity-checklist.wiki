@@ -5,33 +5,33 @@
 **[[Home]]**
 
 ### Core Foundations
-- [[01-Foundational-Security-Concepts.md]]
-- [[02-Operating-Systems]]
-- [[03-Networking-and-Infrastructure]]
+- [[01-Foundational-Security-Concepts|Foundational Security Concepts]]
+- [[02-Operating-Systems|Operating Systems]]
+- [[03-Networking-and-Infrastructure|Networking & Infrastructure]]
 
 ### Application & Network Security
-- [[04-Web-Application-Security]]
-- [[05-Cryptography-and-Authentication]]
+- [[04-Web-Application-Security|Web Application Security]]
+- [[05-Cryptography-and-Authentication|Cryptography & Authentication]]
 
 ### Offensive & Defensive
-- [[06-Penetration-Testing-and-Red-Teaming]]
-- [[07-Social-Engineering-and-Physical-Security]]
+- [[06-Penetration-Testing-and-Red-Teaming|Penetration Testing & Red Teaming]]
+- [[07-Social-Engineering-and-Physical-Security|Social Engineering & Physical Security]]
 
 ### Operations & Incident Management
-- [[08-Forensics-and-Incident-Response]]
-- [[09-Cloud-and-Modern-Infrastructure]]
+- [[08-Forensics-and-Incident-Response|Forensics & Incident Response]]
+- [[09-Cloud-and-Modern-Infrastructure|Cloud & Modern Infrastructure]]
 
 ### Tools & Automation
-- [[10-Tools-Commands-and-Automation]]
+- [[10-Tools-Commands-and-Automation|Tools, Commands & Automation]]
 
 ### Governance & Business
-- [[11-Compliance-Governance-and-Business]]
+- [[11-Compliance-Governance-and-Business|Compliance, Governance & Business]]
 
 ### Future Technologies
-- [[12-Emerging-Technologies]]
+- [[12-Emerging-Technologies|Emerging Technologies]]
 
 ### Reference
-- [[13-Quick-Reference-Checklists]]
+- [[13-Quick-Reference-Checklists|Quick Reference & Checklists]]
 
 ---
 

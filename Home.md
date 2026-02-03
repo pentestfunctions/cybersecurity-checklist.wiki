@@ -23,7 +23,7 @@ AI (*Claude) was used to reformat these notes to make them ready to actually sha
 - [[04-Web-Application-Security|Web Application Security]]
 - [[05-Cryptography-and-Authentication|Cryptography & Authentication]]
 - [[06-Penetration-Testing-and-Red-Teaming|Penetration Testing & Red Teaming]]
-- [[07-Social-Engineering-and-Physical-Security|Social Engineering & Physical 
+- [[07-Social-Engineering-and-Physical-Security|Social Engineering & Physical]]
 - [[08-Forensics-and-Incident-Response|Forensics & Incident Response]]
 - [[09-Cloud-and-Modern-Infrastructure|Cloud & Modern Infrastructure]]
 - [[10-Tools-Commands-and-Automation|Tools, Commands & Automation]]
